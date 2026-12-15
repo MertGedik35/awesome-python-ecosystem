@@ -259,6 +259,8 @@ The entries below focus on Python packages and tools beyond the essential list. 
   `pip install ipython` · [Source](https://github.com/ipython/ipython) · [PyPI](https://pypi.org/project/ipython/)
 - **[Papermill](https://papermill.readthedocs.io/)** - Parameterization and execution tool for Jupyter notebooks.  
   `pip install papermill` · [Source](https://github.com/nteract/papermill) · [PyPI](https://pypi.org/project/papermill/)
+- **[Unique Interface](https://uniqueoss.com/docs/unique-interface)** - Builds browser interfaces for Python functions with chat, streaming, and file inputs.  
+  `pip install unique-interface` · [Source](https://github.com/uniqueopensource/unique-interface) · [PyPI](https://pypi.org/project/unique-interface/)
 #### Classical machine learning
 
 - **[XGBoost](https://xgboost.readthedocs.io/)** - Gradient boosting library used for structured-data machine learning.  
