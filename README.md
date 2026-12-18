@@ -347,6 +347,8 @@ The entries below focus on Python packages and tools beyond the essential list. 
   `pip install lime` · [Source](https://github.com/marcotcr/lime) · [PyPI](https://pypi.org/project/lime/)
 - **[MLflow](https://mlflow.org/docs/latest/)** - Platform for experiment tracking, model packaging, registry, and deployment workflows.  
   `pip install mlflow` · [Source](https://github.com/mlflow/mlflow) · [PyPI](https://pypi.org/project/mlflow/)
+- **[ztxexp](https://ztxtech.github.io/ztxexp/)** - Experiment grid runner that skips previously successful configurations and compares local run metrics with pandas.  
+  `pip install ztxexp` · [Source](https://github.com/ztxtech/ztxexp) · [PyPI](https://pypi.org/project/ztxexp/)
 - **[BentoML](https://docs.bentoml.com/)** - Model serving and packaging framework for production AI services.  
   `pip install bentoml` · [Source](https://github.com/bentoml/BentoML) · [PyPI](https://pypi.org/project/bentoml/)
 #### Full-stack, lightweight, and API web frameworks
